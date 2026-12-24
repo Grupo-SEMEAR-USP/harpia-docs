@@ -1,0 +1,280 @@
+/* Fonte Inter, a mesma da PX4 */
+@import '@fontsource-variable/inter';
+
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #008040;
+  --ifm-color-primary-dark: #00733a;
+  --ifm-color-primary-darker: #006d36;
+  --ifm-color-primary-darkest: #005a2d;
+  --ifm-color-primary-light: #008d46;
+  --ifm-color-primary-lighter: #00934a;
+  --ifm-color-primary-lightest: #00a653;
+  --ifm-font-family-base: 'Inter Variable', system-ui, sans-serif;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 128, 64, 0.12);
+  --ifm-font-color-base: #26292f; /* texto */
+  --ifm-heading-color: #0d1117;   /* títulos */
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #00b35a;
+  --ifm-color-primary-dark: #00a151;
+  --ifm-color-primary-darker: #00984d;
+  --ifm-color-primary-darkest: #007d3f;
+  --ifm-color-primary-light: #00c563;
+  --ifm-color-primary-lighter: #00ce68;
+  --ifm-color-primary-lightest: #00e975;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 179, 90, 0.18);
+  --ifm-background-color: #15181e;         /* fundo da página */
+  --ifm-background-surface-color: #26292f; /* caixas e menus suspensos */
+  --ifm-font-color-base: #d5d8dd;          /* texto */
+  --ifm-heading-color: #ffffff;            /* títulos */
+}
+/* Isso aqui é pra inverter a coruja quando muda pro tema claro*/
+[data-theme='light'] .navbar__logo img {
+    filter: invert(1);
+}
+
+/*Configurações da sidebar*/
+
+:root {
+    --doc-sidebar-width: 272px !important;
+    --menu-fundo: #f5f7f6;
+    --menu-linha: #dfe3e1;
+    --menu-texto-forte: #26292f;
+    --menu-texto: #5c626b;
+}
+
+[data-theme='dark'] {
+    --menu-fundo: #0d1117;
+    --menu-linha: #31343a;
+    --menu-texto-forte: #e6e8eb;
+    --menu-texto: #9aa1ab;
+}
+
+.theme-doc-sidebar-container {
+    background: var(--menu-fundo);
+    border-right: none !important;
+}
+
+.theme-doc-sidebar-container .menu {
+    padding: 0 32px 96px !important;
+}
+
+/*Essa parte deixa o texto menor e coloca o mesmo fundo da pagina*/
+
+.theme-doc-sidebar-menu .menu__list-item {
+    margin: 0;
+}
+.theme-doc-sidebar-menu .menu__link {
+    padding: 4px 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    color: var(--menu-texto);
+}
+.theme-doc-sidebar-menu .menu__link,
+.theme-doc-sidebar-menu .menu__list-item-collapsible {
+    background: transparent !important;
+}
+.theme-doc-sidebar-menu .menu__link--sublist.menu__link--active {
+    color: var(--menu-texto-forte);
+}
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist),
+.theme-doc-sidebar-menu .menu__link:hover {
+    color: var(--ifm-color-primary);
+}
+
+/*Seções principais*/
+.theme-doc-sidebar-menu > .menu__list-item {
+    padding: 10px 0;
+}
+.theme-doc-sidebar-menu > .menu__list-item + .menu__list-item {
+    border-top: 1px solid var(--menu-linha);
+}
+.theme-doc-sidebar-menu > .menu__list-item > .menu__link,
+.theme-doc-sidebar-menu > .menu__list-item > .menu__list-item-collapsible > .menu__link {
+    font-weight: 700;
+    color: var(--menu-texto-forte);
+}
+.theme-doc-sidebar-menu > .menu__list-item > .menu__link--active {
+    color: var(--ifm-color-primary);
+}
+/* Título principal: verde com o mouse em cima ou quando é a página aberta */
+.theme-doc-sidebar-menu > .menu__list-item > .menu__link:hover,
+.theme-doc-sidebar-menu .menu__list-item .menu__list-item-collapsible .menu__link:hover,
+.theme-doc-sidebar-menu .menu__list-item .menu__list-item-collapsible .menu__link[aria-current='page'] {
+    color: var(--ifm-color-primary);
+}
+
+/*Subseções*/
+.theme-doc-sidebar-menu .menu__list {
+    margin: 0;
+    padding: 0;
+}
+.theme-doc-sidebar-menu .menu__list .menu__list {
+    padding-left: 16px;
+    border-left: 1px solid var(--menu-linha);
+}
+
+/*Setinha e traço na página atual*/
+.theme-doc-sidebar-menu .menu__caret {
+    padding: 4px 0;
+}
+.theme-doc-sidebar-menu .menu__caret::before,
+.theme-doc-sidebar-menu .menu__link--sublist-caret::after {
+    width: 25px;
+    min-width: 25px;
+    height: 25px;
+    background-size: 25px 25px;
+    opacity: 0.5;
+}
+.theme-doc-sidebar-menu .menu__list .menu__list .menu__link--active:not(.menu__link--sublist) {
+    position: relative;
+}
+.theme-doc-sidebar-menu .menu__list .menu__list .menu__link--active:not(.menu__link--sublist)::before {
+    content: '';
+    position: absolute;
+    left: -17px;
+    top: 6px;
+    width: 2px;
+    height: 20px;
+    border-radius: 2px;
+    background: var(--ifm-color-primary);
+}
+
+/*Cor da barra superior*/
+:root {
+    --ifm-navbar-background-color: #ffffff;
+    --ifm-navbar-shadow: none;
+}
+[data-theme='dark'] {
+    --ifm-navbar-background-color: var(--ifm-background-color);
+}
+.navbar {
+    border-bottom: 1px solid var(--menu-linha);
+}
+
+/*Logo e nome na barra superior*/
+.navbar__logo {
+    height: 26px;
+    margin-right: 10px;
+}
+.navbar__logo img {
+    height: 26px;
+}
+.navbar__title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+/*Menu lateral sobe até o topo, com a logo dentro dele (como na PX4).
+  Só em tela grande e em páginas que têm o menu lateral.*/
+@media (min-width: 997px) {
+    .navbar {
+        padding-left: 32px; /* alinha a logo com os itens do menu */
+    }
+    html:has(.theme-doc-sidebar-container) .navbar {
+        border-bottom-color: transparent;
+        background: linear-gradient(
+            to right,
+            var(--menu-fundo) var(--doc-sidebar-width),
+            var(--ifm-navbar-background-color) var(--doc-sidebar-width)
+        );
+        background-origin: border-box;
+    }
+    /* linha embaixo da logo */
+    html:has(.theme-doc-sidebar-container) .navbar::before {
+        content: '';
+        position: absolute;
+        bottom: -1px;
+        left: 32px;
+        width: calc(var(--doc-sidebar-width) - 64px);
+        height: 1px;
+        background: var(--menu-linha);
+    }
+    /* linha embaixo do resto da barra */
+    html:has(.theme-doc-sidebar-container) .navbar::after {
+        content: '';
+        position: absolute;
+        bottom: -1px;
+        left: var(--doc-sidebar-width);
+        right: 0;
+        height: 1px;
+        background: var(--menu-linha);
+    }
+}
+
+/*Caixa de dica (:::tip) no verde do grupo*/
+.alert--success {
+    --ifm-alert-background-color: rgba(0, 128, 64, 0.1);
+    --ifm-alert-border-color: var(--ifm-color-primary);
+    --ifm-alert-foreground-color: var(--ifm-font-color-base);
+}
+
+/*Texto selecionado com o mouse*/
+::selection {
+    background: rgba(0, 128, 64, 0.35);
+}
+
+/*Busca: campo e caixa de resultados*/
+:root {
+    --busca-fundo: #ffffff;
+    --busca-selecionado: #eaf3ee;
+    --busca-topo: #26292f;
+}
+[data-theme='dark'] {
+    --busca-fundo: #1c2027;
+    --busca-selecionado: #26292f;
+    --busca-topo: #000000;
+}
+.navbar .navbar__search-input:focus {
+    outline: 2px solid var(--ifm-color-primary);
+}
+/* !important porque o plugin da busca também usa */
+html .algolia-autocomplete .ds-dropdown-menu [class^='ds-dataset-'] {
+    border: 1px solid var(--menu-linha);
+}
+html .algolia-autocomplete .ds-dropdown-menu::before {
+    background: var(--busca-topo);
+    border-color: var(--busca-topo);
+}
+html .algolia-autocomplete .ds-dropdown-menu [class^='ds-dataset-'],
+html .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--wrapper,
+html .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-footer {
+    background: var(--busca-fundo) !important;
+}
+html .algolia-autocomplete .ds-cursor .algolia-docsearch-suggestion .algolia-docsearch-suggestion--wrapper {
+    background: var(--busca-selecionado) !important;
+    box-shadow: inset -2px 0 0 var(--ifm-color-primary);
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--category-header {
+    background: var(--busca-topo) !important;
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--title {
+    color: var(--ifm-heading-color);
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--text,
+html .algolia-autocomplete .algolia-docsearch-suggestion .algolia-docsearch-suggestion--subcategory-column {
+    color: var(--menu-texto);
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion--content::before,
+html .algolia-autocomplete .algolia-docsearch-suggestion--subcategory-column::before {
+    background: var(--menu-linha);
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion--title .algolia-docsearch-suggestion--highlight {
+    color: var(--ifm-color-primary);
+    background: transparent;
+}
+html .algolia-autocomplete .algolia-docsearch-suggestion--text .algolia-docsearch-suggestion--highlight {
+    box-shadow: inset 0 -2px 0 0 var(--ifm-color-primary);
+}
