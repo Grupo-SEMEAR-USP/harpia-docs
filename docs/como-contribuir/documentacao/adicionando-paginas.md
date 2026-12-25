@@ -139,4 +139,12 @@ npm run serve
 
 O primeiro comando falha se houver um link para uma página que não existe ou um caminho errado no menu, e a mensagem indica onde está o problema.
 
-Com tudo certo, veja [Enviando Mudanças](./enviando-mudancas.md) para abrir o *pull request*.
+Confira também:
+
+* [ ] A página aparece no lugar certo do menu.
+* [ ] Os comandos foram testados.
+* [ ] As imagens aparecem bem nos dois temas.
+
+Se você instalou ou atualizou uma dependência, tenha certeza de incluir também o `package.json` e o `package-lock.json`, sempre juntos.
+
+Depois, veja [como abrir um *pull request*](../issues-e-pull-requests.md#como-abrir-um-pull-request). Quando ele é aceito, o site é atualizado sozinho em alguns minutos.

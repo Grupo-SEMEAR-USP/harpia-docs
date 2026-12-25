@@ -15,12 +15,12 @@ sidebar_position: 1
 
 ## Por onde começar
 
-* **[Instalação](#):** configure as dependências e compile o pacote.
-* **[Primeiros Passos](#):** execute sua primeira missão de teste.
-* **[Arquitetura](#):** entenda os módulos e fluxos de comunicação do Harpia.
+* **[Instalação](./primeiros-passos/preparacao-do-ambiente.md):** configure as dependências e compile o pacote.
+* **[Primeiros Passos](./primeiros-passos/index.md):** execute sua primeira missão de teste.
+* **[Arquitetura](./conceitos-e-convencoes/arquitetura.md):** entenda os módulos e fluxos de comunicação do Harpia.
 
 ## Contribuição
 
 * **Problema no Harpia?** [Abra uma *issue*](https://github.com/PedrohvFreitas/harpia-2.0/issues) no repositório do código.
 * **Erro ou algo faltando na documentação?** [Abra uma *issue*](https://github.com/Grupo-SEMEAR-USP/harpia-docs/issues) no repositório da documentação.
-* **Quer escrever ou corrigir uma página?** Comece por [Como Contribuir](./como-contribuir/index.md).
+* **Quer escrever ou corrigir?** Comece por [Como Contribuir](./como-contribuir/index.md).

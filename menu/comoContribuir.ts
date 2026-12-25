@@ -8,12 +8,23 @@ const comoContribuir: ItemDoMenu = {
         id: 'como-contribuir/index',
     },
     items: [
-        'como-contribuir/primeiros-passos',
-        'como-contribuir/enviando-mudancas',
-        'como-contribuir/sintaxe-markdown',
-        'como-contribuir/adicionando-paginas',
-        'como-contribuir/boas-praticas',
-        'como-contribuir/comecando-do-zero',
+        'como-contribuir/issues-e-pull-requests',
+        'como-contribuir/codigo/index',
+        {
+            type: 'category',
+            label: 'Documentação',
+            link: {
+                type: 'doc',
+                id: 'como-contribuir/documentacao/index',
+            },
+            items: [
+                'como-contribuir/documentacao/primeiros-passos',
+                'como-contribuir/documentacao/sintaxe-markdown',
+                'como-contribuir/documentacao/adicionando-paginas',
+                'como-contribuir/documentacao/boas-praticas',
+                'como-contribuir/documentacao/comecando-do-zero',
+            ],
+        },
     ],
 };
 
