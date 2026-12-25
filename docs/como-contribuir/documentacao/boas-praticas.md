@@ -1,6 +1,6 @@
 # Boas Práticas
 
-Algumas recomendações para a documentação continuar fácil de ler e de manter. Para saber como enviar o que você escreveu, veja [Enviando Mudanças](./enviando-mudancas.md).
+Algumas recomendações para a documentação continuar fácil de ler e de manter. Para saber como enviar o que você escreveu, veja [Issues e pull requests](../issues-e-pull-requests.md).
 
 ## Escrita
 
@@ -61,23 +61,12 @@ Cada tipo de nome segue um formato. Em todos eles, não use acentos nem espaços
 | ---------------------------------- | ------------ | ----------------------- |
 | Páginas e pastas em `docs/`        | `kebab-case` | `primeiros-passos.md`   |
 | Imagens                            | `kebab-case` | `esquema-motores.png`   |
-| [*Branches*](./enviando-mudancas.md#criando-uma-branch), depois do tipo         | `kebab-case` | `feat/pagina-calibracao` |
+| [*Branches*](../issues-e-pull-requests.md#como-criar-uma-branch), depois do tipo         | `kebab-case` | `feat/pagina-calibracao` |
 | Arquivos e variáveis em `menu/`    | `camelCase`  | `comoContribuir.ts`     |
 | Tipos do TypeScript                | `PascalCase` | `ItemDoMenu`            |
 
-O nome de uma página vira o endereço dela no site, por isso usa hífen: `/como-contribuir/primeiros-passos`.
+O nome de uma página vira o endereço dela no site, por isso usa hífen: `/como-contribuir/documentacao/primeiros-passos`.
 
 ### No código do Harpia
 
-Ao citar ou mostrar código, escreva os nomes exatamente como estão no [repositório do Harpia](https://github.com/PedrohvFreitas/harpia-2.0):
-
-| O que                                     | Formato            | Exemplo                  |
-| ----------------------------------------- | ------------------ | ------------------------ |
-| Pacotes ROS 2                             | `snake_case`       | `harpia_flight`          |
-| Arquivos `.py`, `.cpp`, `.hpp` e `.yaml`  | `snake_case`       | `command_queue.cpp`      |
-| Parâmetros                                | `snake_case`       | `max_acceleration`       |
-| Funções em Python                         | `snake_case`       | `fly_waypoints`          |
-| Funções em C++                            | `camelCase`        | `acquireControl`         |
-| Classes, em Python e C++                  | `PascalCase`       | `TrajectoryPlanner`      |
-| Mensagens e ações                         | `PascalCase`       | `FollowWaypoints.action` |
-| Constantes em Python                      | `UPPER_SNAKE_CASE` | `REPLAN_LATENCY`         |
+Ao citar ou mostrar código, escreva os nomes exatamente como estão no repositório. Os formatos usados estão em [Código](../codigo/index.md#nomes).
